@@ -1,0 +1,5 @@
+{
+  "name": "GAIA",
+  "description": "A user-friendly application to generate realistic human avatars based on detailed user-defined parameters. Using advanced AI, it creates photorealistic and highly detailed portraits from selections like gender, age, skin tone, and specific facial features.",
+  "requestFramePermissions": []
+}
